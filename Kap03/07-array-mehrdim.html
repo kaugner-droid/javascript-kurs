@@ -106,6 +106,31 @@
       const allSkills = users.flatMap(u => u.skills);
       console.log("Alle Skills (flatMap): ", allSkills);
 
+      /* Übung 
+      1) Lege ein 2D-Array seats mit 2 Reihen à 3 Plätzen an (z.B. Zahlen).
+      2) Ändere den Platz in Reihe 2, Spalte 3 auf 99.
+      3) Berechne die Summe aller Plätze. */
+
+      const seats = [ // 2D-Array Grid
+        [1, 2, 3],
+        [4, 5, 6]
+      ];
+
+      seats[1][2] = 99; // Indexwerte starten bei 0 - newGrid[1] ist also Reihe 2 - newGrid[][2] bezieht sich auf die 3 Zelle der Reihe 
+
+      console.log(seats); // Ausgabe gesamtes Grid
+
+      let summe = 0;
+      console.log("Anzahl der Reihen im Grid: ", seats.length);
+
+      for (let i = 0; i < seats.length; i++) {
+        for (let j = 0; j < seats[i].length; j++) {
+          summe += seats[i][j];
+        }
+      }
+
+      console.log("Summe: ", summe);
+
 
     </script>
   </main>
