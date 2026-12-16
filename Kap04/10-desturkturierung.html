@@ -42,20 +42,29 @@
     const rgb = [255, 128, 64];
 
     // klassisch
-    
+
+    // const red = rgb[0];
+    // const green = rgb[1];
+    // const blue = rgb[2];
+
+    //   console.log(red, green, blue);
 
     /* mit Destrukturierung */
     
-    
+    const [red, green, blue] = rgb;
+    console.log(red, green, blue);
 
     // Mit Überspringen von Werten
     const user = ["Anna", "Müller", 32];
 
-    
+    const [firstName, , age] = user;
+    console.log(firstName, age);
 
     // Mit Default-Werten
     const coords = [10];
 
+      const [x = 0, y = 0] = coords;
+      console.log(x, y);
     
 
     // ---------------------------
@@ -63,16 +72,27 @@
     // ---------------------------
     // console.log("\n***** 2. Objekt-Destrukturierung *****");
 
-
+      const product = {
+        id: 101,
+        title: "Kletterseil",
+        price: 129.99,
+        inStock: true
+      };
     // klassisch
+
+      const title = product.title;
+      const price = product.price;
+      console.log(title, price);
 
     // Destrukturiert
     const { title: name, price: cost } = product;
+    console.log( name, cost);
 
   
 
     // Mit Default-Wert
-  
+      const { discount = 0 } = product;
+      console.log(discount);
     
 
     // ---------------------------
@@ -80,7 +100,7 @@
     // ---------------------------
     // console.log("\n***** 3. Destrukturierung in Funktionsparametern *****");
 
-
+      
 
     // ---------------------------
     // 4. Kombination: Array + Objekt

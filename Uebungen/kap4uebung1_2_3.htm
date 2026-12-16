@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>Übung 1.8</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/kurs-navigation.css">
+    <link rel="stylesheet" href="../css/style.min.css">
+
+    <script>
+        function summe() {
+            summe = zahl1 + zahl2;
+            return summe;
+        }
+
+        function absatzAusgabe(...texte) {
+            for (let i = 0; i < texte.length; i++) {
+                document.write(texte[i] + "<br>");
+            }
+        }
+    </script>
+
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Übung 1.8</h1>
+        </div>
+    </header>
+    <main class="wrapper">
+
+        <script>
+
+            document.write("============== Übung 1 ==============<br><br>");
+            let zahl1 = parseFloat(prompt("Bitte geben die die erste von 2 Zahlen an.", 4));
+            let zahl2 = parseFloat(prompt("Bitte geben die die zweite von 2 Zahlen an.", 5));
+
+
+            let ergebnis = summe();
+            document.write("Die Summe von " + zahl1 + " und " + zahl2 + " ist " + ergebnis);
+
+
+            document.write("<br><br>============== Übung 2 ==============<br><br>");
+            absatzAusgabe("Nachts", "sind", "alle", "Katzen", "immer", "noch", "Katzen.")
+
+            document.write("<br><br>============== Übung 3 ==============<br><br>");
+            // Globale Variablen, da sie auch außerhalb einer function genutzt werden können
+            let BenutzerAnzahl = 666;
+            let Versionsnummer = "1.3";
+
+            function ausgabe() {
+                // Lokale Variablen sind nur in der function vorhanden und müssen im return / return[] landen um außerhalb genutzt werden zu können
+                let Kundennummer = 426913666;
+                let Kundenname = "Lucifer Morningstar";
+
+                document.write("Benutzeranzahl: " + BenutzerAnzahl + "<br>");
+                document.write("Versionsnummer: " + Versionsnummer + "<br>");
+                document.write("Kundennummer: " + Kundennummer + "<br>");
+                document.write("Kundenname: " + Kundenname);
+            }
+
+            // Führt die function "ausgabe" aus
+            ausgabe();
+
+        </script>
+
+    </main>
+
+</body>
+
+</html>

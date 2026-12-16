@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>Übung 1.7</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/kurs-navigation.css">
+    <link rel="stylesheet" href="../css/style.min.css">
+
+    <script>
+        function mittelw(m) {
+            let a = (zahl1 + zahl2 + zahl3) / 3;
+            return a;
+        }
+    </script>
+
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Übung 1.7</h1>
+        </div>
+    </header>
+    <main class="wrapper">
+
+        <script>
+
+            let mittelwert = 0;
+            let zahl1 = parseFloat(prompt("Bitte geben die die erste von 3 Zahlen an.", 3));
+            let zahl2 = parseFloat(prompt("Bitte geben die die zweite von 3 Zahlen an.", 5));
+            let zahl3 = parseFloat(prompt("Bitte geben die die dritte von 3 Zahlen an.", 7));
+
+            mittelwert = mittelw(mittelwert);
+            document.write("Ihre Zahlen " + zahl1 + ", " + zahl2 + ", " + zahl3 + "ergeben einen mittelwert von: " + mittelwert);
+
+        </script>
+
+    </main>
+
+</body>
+
+</html>

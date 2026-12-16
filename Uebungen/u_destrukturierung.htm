@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>Übung 1.8</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/kurs-navigation.css">
+    <link rel="stylesheet" href="../css/style.min.css">
+
+    <script>
+        function berechnung() {
+            let summe = zahl1 + zahl2 + zahl3;
+            let mittelw = summe / 3;
+            return [summe, mittelw];
+        }
+    </script>
+
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Übung 1.8</h1>
+        </div>
+    </header>
+    <main class="wrapper">
+
+        <script>
+
+            let zahl1 = parseFloat(prompt("Bitte geben die die erste von 3 Zahlen an.", 3));
+            let zahl2 = parseFloat(prompt("Bitte geben die die zweite von 3 Zahlen an.", 5));
+            let zahl3 = parseFloat(prompt("Bitte geben die die dritte von 3 Zahlen an.", 7));
+
+            let ergebnis = berechnung();
+            document.write("Die Summe von " + zahl1 + ", " + zahl2 + " und " + zahl3 + " ist " + ergebnis[0]);
+            document.write("<br>Der Mittelwert von " + zahl1 + ", " + zahl2 + " und " + zahl3 + " ist " + ergebnis[1]);
+
+        </script>
+
+    </main>
+
+</body>
+
+</html>
