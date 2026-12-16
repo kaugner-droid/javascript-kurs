@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>Übung 1.15</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/kurs-navigation.css">
+    <link rel="stylesheet" href="../css/style.min.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Übung 1.15</h1>
+        </div>
+    </header>
+    <main class="wrapper">
+
+        <table boarder=1>
+            <tbody>
+                <script>
+                    let count = 0;
+                    let maxNumber = 0;
+                    let maxPositions = [];
+                    for (let x = 0; x < 1; x++) {
+                        document.write("<tr>");
+                        if (x < 1) {
+                            for (let y = count; y < 15; y++) {
+                                document.write(`<td>${y}</td>`);
+                            }
+                        }
+
+                        document.write("</tr>");
+                        document.write("<br>");
+                        if (x < 2) {
+
+                            for (let y = count; y < 15; y++) {
+                                let nmb = Math.floor(Math.random() * 10 + 20);
+                                document.write(`<td>${nmb}</td>`);
+
+                                if (nmb > maxNumber) {
+                                    maxNumber = nmb;
+                                    maxPositions = [y];
+                                } else if (nmb == maxNumber) {
+                                    maxPositions.push(y);
+                                }
+                            }
+
+                        }
+                    }
+                    document.write("</tbody></table>Höchste Zahl: ", maxNumber);
+                    document.write("<br>Position(en) des Maximums: ", maxPositions.join(", "));
+                </script>
+
+
+    </main>
+
+</body>
+
+</html>

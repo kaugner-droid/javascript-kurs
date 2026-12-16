@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>Übung 1.15</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/kurs-navigation.css">
+    <link rel="stylesheet" href="../css/style.min.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Übung 1.15</h1>
+        </div>
+    </header>
+    <main class="wrapper">
+        <script>
+            // Zweidimensionales Array erstellen
+            let feld = [
+                [0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0]
+            ];
+
+            let maximum = 0;
+            let positionen = [];
+
+            // Tabelle beginnen
+            document.write("Feld:<br><br>");
+            document.write("<table border='1'>");
+
+            // Spaltenüberschriften
+            document.write("<tr><td></td>");
+
+            for (let j = 0; j < feld[0].length; j++) {
+                document.write(`<td>${j}</td>`);
+            }
+
+            document.write("</tr>");
+
+            // Zufallszahlen erzeugen und ausgeben
+            for (let i = 0; i < feld.length; i++) {
+
+                document.write("<tr>");
+                document.write(`<td>${i}</td>`);
+
+                for (let j = 0; j < feld[i].length; j++) {
+
+                    let zahl = Math.floor(Math.random() * 11 + 20);
+
+                    feld[i][j] = zahl;
+
+                    document.write(`<td>${zahl}</td>`);
+
+                    // Maximum ermitteln
+                    if (zahl > maximum) {
+                        maximum = zahl;
+                        positionen = [`${i}/${j}`];
+                    }
+                    else if (zahl == maximum) {
+                        positionen.push(`${i}/${j}`);
+                    }
+                }
+
+                document.write("</tr>");
+            }
+
+            document.write("</table>");
+
+            // Ergebnis ausgeben
+            document.write("<br>");
+            document.write(`Maximum: ${maximum}<br>`);
+            document.write(`Position(en) des Maximums: ${positionen.join(" ")}`);
+        </script>
+
+
+    </main>
+
+</body>
+
+</html>

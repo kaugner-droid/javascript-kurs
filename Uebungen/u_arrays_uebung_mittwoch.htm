@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>Übung Mittwoch</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/kurs-navigation.css">
+    <link rel="stylesheet" href="../css/style.min.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Übung Mittwoch</h1>
+        </div>
+    </header>
+    <main class="wrapper">
+
+        <script>
+            // Übung 1: Warteschlange
+            document.write("<h2>Übung 1: Warteschlange</h2>");
+
+            const queue = ["Kunde1", "Kunde2", "Kunde3"];
+
+            // Neuen Kunden hinzufügen
+            queue.push("Kunde4");
+
+            // Ersten Kunden bedienen
+            let servedCustomer = queue.shift();
+
+            // Ausgabe
+            document.write(`Bedient: ${servedCustomer}<br>`);
+            document.write(`Warteschlange: ${queue}<br>`);
+            document.write(`Wartende Kunden: ${queue.length}<br>`);
+
+
+            // Übung 2: Punkteliste auswerten
+            document.write("<h2>Übung 2: Punkteliste auswerten</h2>");
+
+            const points = [5, 12, 8, 20, 3, 15];
+
+            let highest = points[0];
+            let lowest = points[0];
+            let sum = 0;
+
+            for (let i = 0; i < points.length; i++) {
+
+                // Höchsten Wert ermitteln
+                if (points[i] > highest) {
+                    highest = points[i];
+                }
+
+                // Niedrigsten Wert ermitteln
+                if (points[i] < lowest) {
+                    lowest = points[i];
+                }
+
+                // Punkte addieren
+                sum = sum + points[i];
+            }
+
+            // Durchschnitt berechnen
+            let average = sum / points.length;
+
+            document.write(`Höchster Punktwert: ${highest}<br>`);
+            document.write(`Niedrigster Punktwert: ${lowest}<br>`);
+            document.write(`Durchschnitt: ${average.toFixed(2)}<br>`);
+
+
+            // Übung 3: Lagerbestand prüfen
+            document.write("<h2>Übung 3: Lagerbestand prüfen</h2>");
+
+            const stock = [12, 0, 5, 8, 0, 3];
+
+            let emptyWarehouses = 0;
+            let totalStock = 0;
+            let moreThanTen = false;
+
+            for (let i = 0; i < stock.length; i++) {
+
+                // Leere Lager zählen
+                if (stock[i] == 0) {
+                    emptyWarehouses++;
+                }
+
+                // Gesamtbestand berechnen
+                totalStock = totalStock + stock[i];
+
+                // Prüfen, ob ein Lager mehr als 10 Produkte hat
+                if (stock[i] > 10) {
+                    moreThanTen = true;
+                }
+            }
+
+            document.write(`Leere Lager: ${emptyWarehouses}<br>`);
+            document.write(`Gesamtbestand: ${totalStock}<br>`);
+            document.write(`Lager mit mehr als 10 Produkten: ${moreThanTen}`);
+        </script>
+
+    </main>
+
+</body>
+
+</html>

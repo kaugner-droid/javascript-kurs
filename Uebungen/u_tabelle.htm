@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>Übung 1.6</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/kurs-navigation.css">
+    <link rel="stylesheet" href="../css/style.min.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Übung 1.6</h1>
+        </div>
+    </header>
+    <main class="wrapper">
+        <table boarder=1>
+            <tbody>
+                <script>
+                    let count = 0;
+                    for (let x = 0; x < 5; x++) {
+                        document.write("<tr>");
+                        for (let y = count + 1; y < count + 16; y++) {
+                            document.write(`<td>${y}</td>`);
+                        }
+                        count = count + 15;
+                        document.write("</tr>");
+                        document.write("<br>");
+                    }
+                </script>
+            </tbody>
+        </table>
+
+    </main>
+
+</body>
+
+</html>

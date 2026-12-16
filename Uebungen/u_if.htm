@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>Übung 1.3</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/kurs-navigation.css">
+    <link rel="stylesheet" href="../css/style.min.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Übung 1.3</h1>
+        </div>
+    </header>
+    <main class="wrapper">
+        <script>
+            let zahlEins = parseFloat(prompt("Erste Zahl: ", "-12.5"))
+            let zahlZwei = parseFloat(prompt("Zweite Zahl: ", "4.5"))
+            document.write("Ihre Eingaben: " + zahlEins + " und " + zahlZwei + "<br>");
+            if (zahlEins === zahlZwei) {
+                document.write("Die beiden Zahlen sind gleich.");
+            } else if (zahlEins > zahlZwei) {
+                document.write("Die größere Zahl ist " + zahlEins);
+            } else {
+                document.write("Die größere Zahl ist " + zahlZwei);
+            }
+        </script>
+    </main>
+
+</body>
+
+</html>
