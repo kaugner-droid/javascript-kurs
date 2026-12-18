@@ -21,9 +21,21 @@
     <p>
       <script>
 
-	
-    
-  </script>
+        // src- und alt-Attribut erzeugen und Wert zuweisen
+        const bildquelle = document.createAttribute("src");
+        bildquelle.nodeValue = "images/b1.jpg";
+
+        const alternativtext = document.createAttribute("alt");
+        alternativtext.nodeValue = "Am Fluss";
+
+        // Bild-Element erzeugen
+        let bild = document.createElement("img");
+
+        // dem BIldelement die Attributsknoten zuweisen
+        bild.setAttributeNode(bildquelle);
+        bild.setAttributeNode(alternativtext);
+
+      </script>
     </p>
   </main>
   <script src="../js/kurs-navigation.js"></script>
