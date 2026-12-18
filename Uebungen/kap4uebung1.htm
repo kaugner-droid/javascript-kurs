@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>Kapitel 4 Übung 1 und 2</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/kurs-navigation.css">
+    <link rel="stylesheet" href="../css/style.min.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Kapitel 4 Übung 1 und 2</h1>
+        </div>
+    </header>
+    <main class="wrapper">
+
+        <script>
+            let abs1 = "Am frühen Morgen öffnen fünf Bäcker ihre Läden, während über den Dächern schon Möwen kreisen und frische Brötchen duften. Drinnen stapeln sich Äpfel, Körbe voller Nüsse, grünes Gemüse und Käse - daneben steht eine Kanne Olivenöl für die Gäste.";
+            let abs2 = "Später ziehen Schüler mit Büchern und Flöten durch die Gassen, hüpfen über Pfützen und lachen über drollige Käfer auf den Bäumen. Am Nachmittag wird es kühl: Ein müder Löwe gähnt in seiner Höhle, und die Mädchen und Jungen kehren für ein gemütliches Teekränzchen zurück.";
+
+            let text = abs1 + "<br><br>" + abs2;
+            function suchenErsetzen(text) {
+                text = text.replace(/[äÄöÖüÜ]/g, function (buchstabe) {
+                    if (buchstabe == "ä") return "ae";
+                    if (buchstabe == "Ä") return "Ae";
+                    if (buchstabe == "ö") return "oe";
+                    if (buchstabe == "Ö") return "Oe";
+                    if (buchstabe == "ü") return "ue";
+                    if (buchstabe == "Ü") return "Ue";
+                });
+
+                return text;
+            }
+
+            text = suchenErsetzen(text);
+            document.write(text);
+
+
+            const spruch0 = "Spruch0";
+            const spruch1 = "Spruch1";
+            const spruch2 = "Spruch2";
+            const spruch3 = "Spruch3";
+            const spruch4 = "Spruch4";
+            const spruch5 = "Spruch5";
+            const spruch6 = "Spruch6";
+            const spruch7 = "Spruch7";
+            const spruch8 = "Spruch8";
+            const spruch9 = "Spruch9";
+
+            let sprueche = [spruch0, spruch1, spruch2, spruch3, spruch4, spruch5, spruch6, spruch7, spruch8, spruch9];
+
+            let zufall = Math.floor(Math.random() * 10);
+            document.write("<br><br>Hier ein zufälliger Spruch des Tages: ");
+            document.write("<br>" + sprueche[zufall]);
+
+            function zeigeZeit() {
+                const currentDate = new Date();
+                const h = currentDate.getHours().toString().padStart(2, "0");
+                const m = currentDate.getMinutes().toString().padStart(2, "0");
+                const s = currentDate.getSeconds().toString().padStart(2, "0");
+
+                document.title = `${h}:${m}:${s}`;
+                setTimeout("zeigeZeit()", 1000);
+            }
+            zeigeZeit();
+
+        </script>
+    </main>
+
+</body>
+
+</html>
