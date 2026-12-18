@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>Übung Analyse und Manipulation 01</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/kurs-navigation.css">
+    <link rel="stylesheet" href="../css/style.min.css">
+
+    <script src="textanalyse.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Übung Analyse und Manipulation 01</h1>
+        </div>
+    </header>
+
+    <main class="wrapper">
+
+        <script>
+            const text = "JavaScript macht Spaß";
+            document.write(text);
+
+            let analyse = new Textanalyse();
+
+            document.write("Anzahl der Zeichen: " + analyse.anzahlZeichen(text));
+            document.write("Anzahl der Wörter: " + analyse.anzahlWoerter(text));
+        </script>
+
+
+
+    </main>
+</body>
+
+</html>

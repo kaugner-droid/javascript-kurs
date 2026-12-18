@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>Übung 1.10</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/kurs-navigation.css">
+    <link rel="stylesheet" href="../css/style.min.css">
+
+    <!-- JavaScript-Dateien einbinden -->
+    <script src="Rechteck.js"></script>
+    <script src="RechteckGefuellt.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Übung 1.10</h1>
+        </div>
+    </header>
+
+    <main class="wrapper">
+
+        <script>
+            // Gefülltes Rechteck erstellen
+            const rEins = new RechteckGefuellt(
+                50, 10, 100, 200, "Rot", "Schwarz", 3
+            );
+
+            document.write(rEins + "<br>");
+
+            // Rechteck verschieben
+            rEins.verschieben(20, 80);
+
+            // Rechteck skalieren
+            rEins.skalieren(1.5);
+
+            // Füllungsfarbe ändern
+            rEins.fuellungFaerben("Gelb");
+
+            // Rahmenfarbe ändern
+            rEins.rahmenFaerben("Blau");
+
+            // Rahmendicke skalieren
+            rEins.rahmenSkalieren(2);
+
+            document.write(rEins + "<br>");
+        </script>
+
+    </main>
+</body>
+
+</html>

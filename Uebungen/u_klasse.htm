@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>Übung 1.9</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../css/kurs-navigation.css">
+    <link rel="stylesheet" href="../css/style.min.css">
+
+    <script src="Rechteck.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Übung 1.9</h1>
+        </div>
+    </header>
+
+    <main class="wrapper">
+
+        <script>
+            const rEins = new Rechteck(50, 10, 100, 200);
+
+            document.write(rEins + "<br>");
+
+            rEins.verbreitern(50);
+            document.write(rEins + "<br>");
+
+            rEins.erhoehen(20);
+            document.write(rEins + "<br>");
+
+            rEins.skalieren(1.5);
+            document.write(rEins + "<br>");
+
+            rEins.verschieben(20, 80);
+            document.write(rEins);
+        </script>
+
+    </main>
+</body>
+
+</html>
